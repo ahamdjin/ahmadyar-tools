@@ -4,6 +4,7 @@ import { UTILITIES, type UtilitySlug } from './utilities/catalog'
 import { TOOLS } from './tools'
 
 export const UTILITY_SEO: Record<UtilitySlug, { title: string; description: string; guide: string; guideLabel: string }> = {
+  'image-upscaler': {title:'Free Image Upscaler | 2×, 3× & 4× Lanczos Enlargement',description:'Upscale photos and graphics in your browser with Lanczos resampling. Enlarge up to ten images and download PNG, JPG or WebP individually or as a ZIP.',guide:'claude-n8n',guideLabel:'Claude and n8n workflow setup'},
   'remove-c2pa': {title:'100% Free C2PA Metadata Remover | Unlimited Batches',description:'Create a JPG copy without embedded Content Credentials. Preview the export, keep the original filename if you like, and download it in your browser.',guide:'claude-n8n',guideLabel:'Claude and n8n workflow setup'},
   'content-credentials': {title:'100% Free C2PA Credential Inspector | Unlimited Checks',description:'Check an image for embedded C2PA credentials and explore its recorded signer, editing history and declared AI tools in your browser.',guide:'claude-n8n',guideLabel:'Claude and n8n workflow setup'},
   'query-string-to-json': { title: 'Query String to JSON Converter', description: 'Decode URL parameters into JSON arrays while preserving repeated keys and blank values. Copy or download the result for your next workflow step.', guide: 'claude-n8n', guideLabel: 'Claude and n8n workflow setup' },

@@ -1,4 +1,5 @@
 export const UTILITIES = [
+  {slug:'image-upscaler',title:'Free Image Upscaler',shortTitle:'Image upscaler',category:'Media',description:'Enlarge images 2×, 3× or 4× with Lanczos resampling. Compare original and output dimensions, then download PNG, JPG or WebP.',action:'Upscale images',example:''},
   {slug:'remove-c2pa',title:'100% Free C2PA Metadata Remover',shortTitle:'Remove C2PA metadata',category:'Media',description:'Unlimited batches of up to 10 PNG or WebP images. Export JPG copies without embedded Content Credentials.',action:'Export JPG',example:''},
   {slug:'content-credentials', title:'100% Free C2PA Content Credentials Inspector', shortTitle:'Content credentials', category:'Media', description:'Unlimited checks. Inspect the signed history of an image. See who signed it, what changed, and whether a recorded action names an AI tool.', action:'Inspect image', example:''},
   {slug:'image-compressor',title:'100% Free Image Compressor',shortTitle:'Image compressor',category:'Media',description:'Unlimited forever. Choose a target size per image, compare the result, and download up to ten images per batch.',action:'Compress images',example:''},
